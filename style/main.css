@@ -1,0 +1,97 @@
+header {
+    width: 100%; height: 50px;
+    background-color: #FFC0CB;
+}
+
+footer {
+    width: 100%; height: 50px;
+    background-color: #FFC0CB;
+}
+
+td#a {
+    background-color: #FF1493;
+    color: #008000;
+    height: 50px; width: 200px;
+}
+
+td#b {
+    background-color: #8B0000;
+    color: #FFD700;
+    height: 50px; width: 200px;
+}
+
+td#c {
+    background-color: #FF8C00;
+    color: #F5F5DC;
+    height: 50px; width: 200px;
+}
+
+td#d {
+    background-color: #FFFF00;
+    color: #DAA520;
+    height: 50px; width: 200px;
+}
+
+td#e {
+    background-color: #FF69B4;
+    height: 50px; width: 200px;
+}
+
+td#f {
+    background-color: #DC143C;
+    height: 50px; width: 200px;
+}
+
+td#g {
+    background-color: #FF7F50;
+    height: 50px; width: 200px;
+}
+
+td#h {
+    background-color: #FFDAB9;
+    height: 50px; width: 200px;
+}
+
+td#i {
+    background-color: #800000;
+    color: #00FF00;
+    height: 50px; width: 200px;
+}
+
+td#j {
+    background-color: #90EE90;
+    color: #EE82EE;
+    height: 50px; width: 200px;
+}
+
+td#k {
+    background-color: #FF00FF;
+    color: #FAEBD7;
+    height: 50px; width: 200px;
+}
+
+td#l {
+    background-color: #4169E1;
+    color: #2F4F4F;
+    height: 50px; width: 200px;
+}
+
+td#m {
+    background-color: #A0522D;
+    height: 50px; width: 200px;
+}
+
+td#n {
+    background-color: #6B8E23;
+    height: 50px; width: 200px;
+}
+
+td#o {
+    background-color: #DDA0DD;
+    height: 50px; width: 200px;
+}
+
+td#p {
+    background-color: #00BFFF;
+    height: 50px; width: 200px;
+}
